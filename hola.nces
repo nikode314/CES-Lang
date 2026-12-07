@@ -1,0 +1,21 @@
+<Este otro sería un .nces, porque no hace falta que se repita>
+
+titulo "Calculadora - CES-Lang"
+
+decir "======================"
+decir "     CALCULADORA"
+decir "======================"
+
+var numero1 = 0
+var numero2 = 0
+var resultado = 0
+
+preguntar numero1, num, "Introduce el primer numero: "
+preguntar numero2, num, "Introduce el segundo numero: "
+
+sumar resultado, numero1
+sumar resultado, numero2
+
+decirl "El resultado es: "
+decir resultado
+final

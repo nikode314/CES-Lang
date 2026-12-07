@@ -1,0 +1,46 @@
+<Este archivo sería un .ces, para que se repita para siempre.>
+
+titulo "Adivina el numero"
+
+cuando inicio:
+    decir "=========================="
+    decir "   ADIVINA EL NUMERO"
+    decir "=========================="
+
+    var secreto = 42
+    var intentos = 0
+    var respuesta = 0
+    var jugando = verdadero
+    var inicio = falso
+fin
+
+cuando jugando:
+    preguntar respuesta, num, "Introduce un numero: "
+    sumar intentos, 1
+
+    si igual o mayor intentos == 5:
+        decirl "perdiste, el numero era: "
+        decir secreto
+        final
+    fin
+
+    si respuesta == secreto:
+        decirl "¡Correcto! Has ganado con "
+        decirl intentos
+        decir " intento(s)."
+        var jugando = falso
+    fin
+
+    si mayor respuesta == secreto:
+        decir "Demasiado grande."
+    fin
+
+    si menor respuesta == secreto:
+        decir "Demasiado pequeño."
+    fin
+fin
+
+cuando no jugando:
+    decir "Gracias por jugar."
+    final
+fin
